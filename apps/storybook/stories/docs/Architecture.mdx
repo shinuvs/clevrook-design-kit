@@ -1,0 +1,42 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Docs/Architecture" />
+
+# Token Architecture
+
+Clevrook Design System uses a three-tier token architecture:
+
+## 1. Primitives
+
+Raw design values — color palettes, spacing scale, typography scale, radius, elevation, motion.
+
+**Rule:** Primitives are only consumed by the semantic layer. Never use primitives directly in components.
+
+## 2. Semantic Tokens
+
+Intent-based tokens derived from primitives. Handle light/dark themes and interactive states (`default`, `hover`, `pressed`, `disabled`, `focus`).
+
+Examples: `color.background.primary`, `color.text.secondary`, `typography.heading.lg`
+
+## 3. Component Tokens
+
+Per-component token mappings that reference semantic tokens only.
+
+Examples: `button.primary.background.default`, `input.border.focus`
+
+## White-labeling
+
+To rebrand for a different company or product:
+
+1. Create a new brand file in `packages/tokens/src/brands/`
+2. Override `PrimitiveColors` (and optionally other primitives)
+3. Pass your primitives to `createTheme(customPrimitives)`
+
+All semantic and component tokens will automatically derive from your new primitives.
+
+```tsx
+import { createTheme } from '@clevrook/tokens';
+import { acmePrimitives } from './brands/acme';
+
+const theme = createTheme(acmePrimitives, 'light');
+```

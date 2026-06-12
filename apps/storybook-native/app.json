@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Clevrook Native Storybook",
+    "slug": "clevrook-storybook-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clevrook.storybook"
+    },
+    "android": {
+      "package": "com.clevrook.storybook"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@clevrook/tokens",
+  "version": "0.1.0",
+  "description": "Design tokens for Clevrook Design System",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./primitives": {
+      "import": "./dist/primitives/index.js",
+      "require": "./dist/primitives/index.cjs",
+      "types": "./dist/primitives/index.d.ts"
+    },
+    "./semantic": {
+      "import": "./dist/semantic/index.js",
+      "require": "./dist/semantic/index.cjs",
+      "types": "./dist/semantic/index.d.ts"
+    },
+    "./component": {
+      "import": "./dist/component/index.js",
+      "require": "./dist/component/index.cjs",
+      "types": "./dist/component/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0"
+  }
+}

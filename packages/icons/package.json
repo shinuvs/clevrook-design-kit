@@ -1,0 +1,48 @@
+{
+  "name": "@clevrook/icons",
+  "version": "0.1.0",
+  "description": "Icon components for Clevrook Design System",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./web": {
+      "import": "./dist/web.js",
+      "require": "./dist/web.cjs",
+      "types": "./dist/web.d.ts"
+    },
+    "./native": {
+      "import": "./dist/native.js",
+      "require": "./dist/native.cjs",
+      "types": "./dist/native.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@clevrook/theme": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "lucide-react": ">=0.400.0",
+    "lucide-react-native": ">=0.400.0",
+    "react-native": ">=0.73.0",
+    "react-native-svg": ">=15.0.0"
+  },
+  "peerDependenciesMeta": {
+    "lucide-react": { "optional": true },
+    "lucide-react-native": { "optional": true },
+    "react-native": { "optional": true },
+    "react-native-svg": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "lucide-react": "^0.513.0",
+    "react": "^19.1.0",
+    "tsup": "^8.5.0"
+  }
+}

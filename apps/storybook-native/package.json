@@ -1,0 +1,47 @@
+{
+  "name": "@clevrook/storybook-native",
+  "version": "0.1.0",
+  "private": true,
+  "main": ".rnstorybook/index.js",
+  "scripts": {
+    "prestorybook": "pnpm --filter @clevrook/tokens --filter @clevrook/theme --filter @clevrook/icons --filter @clevrook/native build && pnpm storybook-generate",
+    "storybook-generate": "sb-rn-get-stories -c .rnstorybook",
+    "storybook": "expo start",
+    "storybook:ios": "expo start --ios",
+    "storybook:android": "expo start --android",
+    "start": "expo start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.29.7",
+    "@clevrook/icons": "workspace:*",
+    "@clevrook/native": "workspace:*",
+    "@clevrook/theme": "workspace:*",
+    "@clevrook/tokens": "workspace:*",
+    "@expo-google-fonts/plus-jakarta-sans": "^0.4.2",
+    "@expo/metro-runtime": "~5.0.5",
+    "@gorhom/bottom-sheet": "^5.1.6",
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "@storybook/addon-ondevice-actions": "^8.6.4",
+    "@storybook/addon-ondevice-controls": "^8.6.4",
+    "@storybook/react": "^8.6.14",
+    "@storybook/react-native": "^8.6.4",
+    "expo": "~53.0.20",
+    "expo-font": "~13.3.2",
+    "expo-modules-core": "~2.5.0",
+    "expo-status-bar": "~2.2.3",
+    "lucide-react-native": "^0.513.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-reanimated": "~3.17.5",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-svg": "15.11.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.27.4",
+    "@types/react": "~19.0.14",
+    "typescript": "^5.8.3"
+  }
+}

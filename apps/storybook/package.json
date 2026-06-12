@@ -1,0 +1,33 @@
+{
+  "name": "@clevrook/storybook",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "prestorybook": "pnpm --filter @clevrook/tokens --filter @clevrook/theme --filter @clevrook/icons --filter @clevrook/web build",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clevrook/icons": "workspace:*",
+    "@clevrook/theme": "workspace:*",
+    "@clevrook/tokens": "workspace:*",
+    "@clevrook/web": "workspace:*",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^8.6.14",
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/react": "^8.6.14",
+    "@storybook/react-vite": "^8.6.14",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "lucide-react": "^0.513.0",
+    "storybook": "^8.6.14",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
